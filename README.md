@@ -1,6 +1,10 @@
 <div align="center">
 
 # 🌌 SENTINEL_FOCUS // DERİN_ÇALIŞMA_KALESİ
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### **[ TERMİNAL // SEVİYE_4_ERİŞİM_ONAYLANDI ]**
 
 <br/>
